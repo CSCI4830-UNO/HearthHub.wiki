@@ -1,7 +1,9 @@
 Welcome to the HearthHub wiki!
 
 
-Sprint 1 & 2 notes are in https://github.com/CSCI4830-UNO/HearthHub/issues and they are all complete.
+Sprint 1 plan was to get the project set up, the UI built out, and all the database tables created and relationships established. We ended up getting this done plus a little bit of integration for the sprint 1 presentation.
+
+Sprint 2 was all about taking the UI and implementing endpoints to store data in the database, we spent most of the sprint creating endpoints and then hooking those endpoints up to pull real data from the backend. Our code now functions as it should and there are no more hardcoded values, everything is dynamic and stored in Supabase.
 
 10/03/25  Meeting Notes
 In this meeting on 10/03/25 we were able to create the Functional and NonFunctional Requirements for the Hearth Hub Project.  There was a spirited discussion on what stakeholder would be responsible for what actions.  All FR/NR Requirements were loaded into GitHub and the Word Doc was prepared for submission by 10/07/25
