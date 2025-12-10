@@ -1,7 +1,7 @@
 Welcome to the HearthHub wiki!
 
 
-
+Sprint 1 & 2 notes are in https://github.com/CSCI4830-UNO/HearthHub/issues and they are all complete.
 
 10/03/25  Meeting Notes
 In this meeting on 10/03/25 we were able to create the Functional and NonFunctional Requirements for the Hearth Hub Project.  There was a spirited discussion on what stakeholder would be responsible for what actions.  All FR/NR Requirements were loaded into GitHub and the Word Doc was prepared for submission by 10/07/25
